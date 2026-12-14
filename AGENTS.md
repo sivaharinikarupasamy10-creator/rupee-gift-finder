@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## GIFTIFY architecture
+- Keep sample catalog and cart calculations in src/lib/gifts.ts; clearly label invented catalog data until Shopify replaces it.
+- The ShopProvider owns visit-only preview bag and wishlist state; never imply these are persisted orders or accept payments without a connected provider.
+- Product pages use the products/$id route and URL search parameters control catalog filtering, so links stay shareable.

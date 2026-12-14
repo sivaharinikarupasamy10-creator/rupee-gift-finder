@@ -1,7 +1,7 @@
 # GIFTIFY
 
-- [ ] Connect Shopify after the owner chooses a new or existing store.
-- [ ] Create the premium pastel-pink storefront and product imagery.
-- [ ] Connect product discovery, product details, wishlist, cart, and checkout.
-- [ ] Provide order/account access and product/inventory administration appropriate to the connected store.
-- [ ] Verify shopping interactions and mobile layout.
+- [x] Create the premium pastel-pink storefront with generated gift photography.
+- [x] Add sample-product search, categories, collection filters, product pages, and visit-only wishlist and bag.
+- [x] Verify shopping interactions and mobile layout.
+- [ ] Connect Shopify (setup was declined) to replace sample products and enable secure checkout, delivery addresses, orders, and inventory administration.
+- [ ] Add customer accounts and persisted wishlists after store setup and the owner's profile-data decision.
